@@ -1,6 +1,7 @@
-Conceitos:
+##Conceitos:
 
 @Field() = determina qual o tipo do campo, que também é usado para coletar metadados do sistema de reflexão TypeScript.
+***OBS: se você não declarar nada na @Field() ele reconhecerá o conteúdo como String.
 
 Quando for passar um array de objetos é necessário declarar essa informação na @Field() da seguinte forma:
 
